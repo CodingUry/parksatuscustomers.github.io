@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Parks @ Us</title>
+    <link rel="stylesheet" href="cssPark.css" />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="parkHome.html" class="logo">
+          <span>P</span>arks <span class="at">@</span> <span>Us</span>
+        </a>
+        <nav class="nav-links">
+          <a href="parkHome.html">Home</a>
+          <a href="parkAbout.html">About</a>
+          <a href="parkServices.html">Services & Rates</a>
+          <a href="parkContact.html">Contact</a>
+          <a href="parkInfo.html">Parking info</a>
+          <a href="https://codingury.github.io/parksatus.github.io/" class="staff-btn">Staff portal</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="about-hero">
+        <div class="section-container">
+          <p class="small-title">CONTACT US</p>
+          <h1>
+            A question before<br />
+            your next visit?
+          </h1>
+          <p class="about-hero-description">
+            We are here to help with parking services, rates and facility
+            information.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <div class="section-container">
+          <div class="contact-grid">
+            <div class="form-card">
+              <h2>Send us a message</h2>
+              <p class="required-note"><span>*</span> Required fields.</p>
+
+              <form action="#" method="post" class="contact-form">
+                <div class="form-group">
+                  <label for="customer-name"
+                    >Customer name <span>*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="customer-name"
+                    name="customer_name"
+                    placeholder="Uriel Lunes"
+                    maxlength="50"
+                    required
+                  />
+                  <small class="field-hint">Up to 50 characters</small>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-number"
+                    >Contact number <span>*</span></label
+                  >
+                  <input
+                    type="tel"
+                    id="contact-number"
+                    name="contact_number"
+                    placeholder="09171234567"
+                    pattern="[0-9]{11}"
+                    maxlength="11"
+                    required
+                  />
+                  <small class="field-hint">11-digit contact number</small>
+                </div>
+
+                <div class="form-group">
+                  <label for="inquiry-message"
+                    >Inquiry or message <span>*</span></label
+                  >
+                  <textarea
+                    id="inquiry-message"
+                    name="inquiry_message"
+                    rows="4"
+                    placeholder="Hello! Could you confirm your operating hours and whether a space is suitable for my SUV?"
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="primary-btn submit-btn">
+                  Send inquiry
+                </button>
+
+                <button type="reset" class="reset-btn">
+                  Try an empty submission
+                </button>
+              </form>
+            </div>
+
+            <div class="info-column">
+              <h2>Let&rsquo;s make your visit easier.</h2>
+
+              <div class="info-block">
+                <h3>Contact information</h3>
+                <p>Business phone: 09123456789</p>
+                <p>Business email: Park@Us@gmail.com</p>
+              </div>
+
+              <div class="info-block">
+                <h3>Business location</h3>
+                <p>
+                  1232 Taft Avenue, Barangay 669, Ermita, Manila, Metro Manila,
+                  Philippines 1000.
+                </p>
+              </div>
+
+              <div class="info-block">
+                <h3>Operating hours</h3>
+                <p>Monday to Sunday: 12:00 AM &ndash; 11:59 PM</p>
+              </div>
+
+              <div class="info-block">
+                <h3>Stay connected</h3>
+                <p>Facebook: Park@Us</p>
+                <p>Instagram: Park@Us</p>
+              </div>
+
+              <div class="location-card">
+                <div class="location-details">
+                  <span class="location-eyebrow">LOCATION</span>
+                  <h3>Parks @ Us<br />Address coming soon</h3>
+                  <p>Find us Here</p>
+                </div>
+
+                <div class="location-map">
+                  <img
+                    src="map.png"
+                    alt="Map pin showing Parks @ Us at 1232 Taft Avenue, Ermita, Manila"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="appeals-callout">
+        <div class="section-container">
+          <h2>Looking for parking policies or a ban appeal?</h2>
+
+          <p>
+            Find clear guidance and submit an appeal for staff review in Parking
+            information.
+          </p>
+
+          <a href="parkInfo.html" class="primary-btn">
+            Parking information &amp; appeals
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h2 class="footer-logo">
+            <span>Park</span> <span class="at">@</span> <span>Us</span>
+          </h2>
+        </div>
+
+        <div class="footer-links">
+          <a href="parkHome.html">Home</a>
+          <a href="parkAbout.html">About</a>
+          <a href="parkServices.html">Services & rates</a>
+          <a href="parkContact.html">Contact</a>
+          <a href="parkInfo.html">Parking info & appeals</a>
+        </div>
+
+        <p class="footer-details">
+          Contact: 09123456789 | Location & operating hours: Manila 24/7
+        </p>
+
+        <p class="copyright">
+          © 2026 Parks @ Us : Group 8 | Lunes | Tinoy | Torres | Pagalilauan
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

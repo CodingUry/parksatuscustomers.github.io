@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Information | Parks @ Us</title>
+    <link rel="stylesheet" href="cssPark.css" />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="parkHome.html" class="logo">
+          <span>P</span>arks <span class="at">@</span> <span>Us</span>
+        </a>
+        <nav class="nav-links">
+          <a href="parkHome.html">Home</a>
+          <a href="parkAbout.html">About</a>
+          <a href="parkServices.html">Services & Rates</a>
+          <a href="parkContact.html">Contact</a>
+          <a href="parkInfo.html">Parking info</a>
+          <a href="https://codingury.github.io/parksatus.github.io/" class="staff-btn">Staff portal</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="about-hero">
+        <div class="section-container">
+          <p class="small-title">CONTACT US</p>
+          <h1>
+            Find the right space<br />
+            for your vehicle.
+          </h1>
+          <p class="about-hero-description">
+            Staff-assisted check-in, parking slot assignment, occupancy
+            monitoring and a guided payment process.
+          </p>
+        </div>
+      </section>
+
+      <section class="before-park-section">
+        <div class="section-container">
+          <div class="info-grid">
+            <div class="guidelines-column">
+              <h2>Before you park</h2>
+              <div class="guideline-item">
+                <h3>Follow staff instructions</h3>
+                <p>Check in before parking and use only your assigned slot.</p>
+              </div>
+
+              <div class="guideline-item">
+                <h3>Keep the facility accessible</h3>
+                <p>Do not obstruct access lanes, exits or another vehicle.</p>
+              </div>
+
+              <div class="guideline-item">
+                <h3>Respect restrictions</h3>
+                <p>
+                  Only eligible vehicles may enter. Active bans require staff
+                  review before parking.
+                </p>
+              </div>
+
+              <div class="guideline-item">
+                <h3>Review your charges</h3>
+                <p>
+                  Confirm parking fees, overtime and any additional damage
+                  charge before payment.
+                </p>
+              </div>
+            </div>
+
+            <div class="ban-status-card">
+              <h2>What does my ban status mean?</h2>
+
+              <div class="status-box status-active">
+                <h3>Active &middot; 7 days remaining</h3>
+                <p class="status-meta">
+                  BAN00001 &middot; C0003 &middot; NOP1234
+                </p>
+                <p>14-day ban; 7 days remaining (simulated).</p>
+              </div>
+
+              <div class="status-box status-expired">
+                <h3>Expired &middot; 0 days remaining</h3>
+                <p>
+                  The recorded ban period has ended. Staff confirm eligibility
+                  at your next visit.
+                </p>
+              </div>
+
+              <div class="status-box status-lifted">
+                <h3>Lifted &middot; Staff decision</h3>
+                <p>
+                  An authorized staff member has approved a review and lifted
+                  the ban.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="appeal-section">
+        <div class="section-container">
+          <div class="appeal-grid">
+            <div class="review-column">
+              <h2>Request a review</h2>
+
+              <p class="review-intro">
+                If you believe a ban should be reconsidered, send your customer
+                ID, vehicle plate number and reason for appeal.
+              </p>
+
+              <ol class="review-steps">
+                <li>1. Submit your appeal</li>
+                <li>2. Authorized staff review the information</li>
+                <li>3. Staff approve or reject the request</li>
+              </ol>
+
+              <div class="appeal-notice">
+                <h3>Submitting does not remove a ban</h3>
+                <p>
+                  Your ban remains active until it expires or authorized staff
+                  decide to lift it. Customers cannot lift their own bans.
+                </p>
+              </div>
+            </div>
+
+            <div class="appeal-form-card">
+              <h2>Tell us what happened</h2>
+              <p class="required-note"><span>*</span> Required fields</p>
+
+              <form action="#" method="post" class="appeal-form">
+                <div class="form-group">
+                  <label for="customer-id">Customer ID <span>*</span></label>
+                  <input
+                    type="text"
+                    id="customer-id"
+                    name="customer_id"
+                    placeholder="C0003"
+                    maxlength="5"
+                    required
+                  />
+                  <small class="field-hint">Exactly 5 characters</small>
+                </div>
+
+                <div class="form-group">
+                  <label for="vehicle-plate"
+                    >Vehicle plate number <span>*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="vehicle-plate"
+                    name="vehicle_plate"
+                    placeholder="NOP1234"
+                    maxlength="7"
+                    required
+                  />
+                  <small class="field-hint">Up to 7 characters</small>
+                </div>
+
+                <div class="form-group">
+                  <label for="appeal-reason"
+                    >Reason for appeal <span>*</span></label
+                  >
+                  <textarea
+                    id="appeal-reason"
+                    name="appeal_reason"
+                    rows="3"
+                    placeholder="I understand the parking restriction. I would like staff to review the circumstances of my ban and consider my request."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="primary-btn submit-btn">
+                  Submit appeal for review
+                </button>
+
+                <button type="reset" class="reset-btn">
+                  Try an empty submission
+                </button>
+
+                <p class="confirmation-note">
+                  A submission confirmation will appear.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h2 class="footer-logo">
+            <span>Park</span> <span class="at">@</span> <span>Us</span>
+          </h2>
+        </div>
+
+        <div class="footer-links">
+          <a href="parkHome.html">Home</a>
+          <a href="parkAbout.html">About</a>
+          <a href="parkServices.html">Services & rates</a>
+          <a href="parkContact.html">Contact</a>
+          <a href="parkInfo.html">Parking info & appeals</a>
+        </div>
+
+        <p class="footer-details">
+          Contact: 09123456789 | Location & operating hours: Manila 24/7
+        </p>
+
+        <p class="copyright">
+          © 2026 Parks @ Us : Group 8 | Lunes | Tinoy | Torres | Pagalilauan
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
